@@ -9,6 +9,7 @@ Download them from the [Releases](../../releases) page.
 | Test | What it is | Latest | Status |
 | --- | --- | --- | --- |
 | Tube | Draws the picture like a CRT, with scanlines that get thicker in bright areas | [Tube 2](../../releases/tag/0.1.0-tube.2) | Works on the Pocket, garbled on the Dock |
+| Effects | Tube, plus `Layer Lens` to look at a game's layers and effects that react to low health | [Effects 1](../../releases/tag/0.1.0-effects.1) | In testing, garbled on the Dock |
 
 ## How builds are named
 
