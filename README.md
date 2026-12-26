@@ -8,7 +8,7 @@ Download them from the [Releases](../../releases) page.
 
 | Test | What it is | Latest | Status |
 | --- | --- | --- | --- |
-| Tube | Draws the picture like a CRT, with scanlines that get thicker in bright areas | [Tube 1](../../releases/tag/0.1.0-tube.1) | Works on the Pocket, garbled on the Dock |
+| Tube | Draws the picture like a CRT, with scanlines that get thicker in bright areas | [Tube 2](../../releases/tag/0.1.0-tube.2) | Works on the Pocket, garbled on the Dock |
 
 ## How builds are named
 
@@ -20,9 +20,10 @@ Download them from the [Releases](../../releases) page.
 
 ## Installation
 
-1. Unzip the release and copy the core folder, such as `alfatreze.NeoSNES_Tube`, into the `Cores` folder on your SD card.
-2. The SNES platform files must be on the card. If you have [agg23's SNES core](https://github.com/agg23/openfpga-SNES) installed, they already are.
-3. Put your ROMs in `/Assets/snes/common`.
+1. Unzip the release and copy the contents of its `Cores` and `Platforms` folders into the same folders on your SD card.
+2. Put your ROMs in `/Assets/snes/common`, the same folder other SNES cores use.
+
+Test builds are in the Pocket menu under `NeoSNES Test`.
 
 All SNES cores on the card share the same ROMs and save files. To remove a test, delete its folder from `Cores`.
 
