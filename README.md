@@ -4,20 +4,24 @@ Test builds of NeoSNES, a Super Nintendo core for the Analogue Pocket with CRT l
 
 Download them from the [Releases](../../releases) page.
 
-## Tests
+## Latest build
 
-| Test | What it is | Latest | Status |
-| --- | --- | --- | --- |
-| Tube | Draws the picture like a CRT, with scanlines that get thicker in bright areas | [Tube 2](../../releases/tag/0.1.0-tube.2) | Works on the Pocket, garbled on the Dock |
-| Effects | Tube, plus `Layer Lens` to look at a game's layers and effects that react to low health | [Effects 1](../../releases/tag/0.1.0-effects.1) | In testing, garbled on the Dock |
+**[Test 1](../../releases/tag/0.1.0-test.1)** is for the Pocket's own screen and the Dock. Automatic switching on the Dock is new and needs testing.
+
+* `Tube` draws the picture like a CRT, with scanlines that get thicker in bright areas
+* `Cleanup` has dedithering and smoothing, and `Signal` has S-Video and composite. They can be used together
+* `Layer Lens` shows only some of a game's layers
+* `Low Health Effects` reacts to your health in Super Metroid, Zelda: A Link to the Past, and Mega Man X
+
+It doesn't run Super FX games yet. Use [Tube 2](../../releases/tag/0.1.0-tube.2) for those.
 
 ## How builds are named
 
-`Tube 1`, `Tube 2`, and so on: the topic, then a number that goes up with every build. Numbers are never reused.
+`Test 1`, `Test 2`, and so on. The number goes up with every build and is never reused.
 
-* Each topic is its own core, such as `alfatreze.NeoSNES_Tube`. A newer build replaces the older one, and other topics and SNES cores stay as they are.
-* The Pocket shows the full version, such as `0.1.0-tube.1`. The first part is the NeoSNES version the test is meant for.
-* When a test is finished, it moves into NeoSNES and its core can be deleted from the card.
+* All test builds are one core, `alfatreze.NeoSNES_Test`. A newer build replaces the older one, and other SNES cores stay as they are.
+* The Pocket shows the full version, such as `0.1.0-test.1`. The first part is the NeoSNES version the test is meant for.
+* Tube and Effects were separate tests before Test 1. Their old builds are still on the Releases page.
 
 ## Installation
 
@@ -26,7 +30,7 @@ Download them from the [Releases](../../releases) page.
 
 Test builds are in the Pocket menu under `NeoSNES Test`.
 
-All SNES cores on the card share the same ROMs and save files. To remove a test, delete its folder from `Cores`.
+All SNES cores on the card share the same ROMs and save files. To remove the test core, delete `alfatreze.NeoSNES_Test` from `Cores`.
 
 ## Reporting a problem
 
